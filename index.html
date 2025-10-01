@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Trippy Visuals</title>
+    <style>
+      body {
+        font-family: sans-serif;
+        background: #111;
+        color: #eee;
+        text-align: center;
+      }
+      label {
+        display: block;
+        margin-top: 1rem;
+      }
+      canvas {
+        margin-top: 1rem;
+        border: 1px solid #444;
+        max-width: 90%;
+      }
+      button {
+        margin-top: 1rem;
+        padding: 0.5rem 1rem;
+        font-size: 1rem;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>🎶 Trippy Visuals App</h1>
+
+    <label>
+      Upload Image:
+      <input type="file" id="imgInput" accept="image/*" />
+    </label>
+
+    <label>
+      Upload Audio:
+      <input type="file" id="audioInput" accept="audio/*" />
+    </label>
+
+    <button id="recordBtn">▶️ Play & Record</button>
+
+    <br />
+    <audio id="audio" controls></audio>
+    <br />
+    <canvas></canvas>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
